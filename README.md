@@ -136,8 +136,7 @@ Drug-Prediction/
 │
 ├── Drug_Prediction.ipynb
 ├── drug200.csv
-├── README.md
-└── requirements.txt
+└── README.md
 ```
 
 ---
