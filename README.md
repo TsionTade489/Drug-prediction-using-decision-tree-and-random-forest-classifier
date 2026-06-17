@@ -175,8 +175,6 @@ and run all cells.
 ## Future Improvements
 
 - Hyperparameter tuning using GridSearchCV
-- Cross-validation for more robust evaluation
-- Feature importance analysis
 - Model deployment using Streamlit
 - Comparison with additional classification algorithms such as Logistic Regression, SVM, and XGBoost
 
